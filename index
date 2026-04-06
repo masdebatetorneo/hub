@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Panel do Xuíz</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #0047AB, #002f6c);
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+
+    .container {
+        text-align: center;
+    }
+
+    h1 {
+        margin-bottom: 40px;
+        font-size: 28px;
+    }
+
+    .buttons {
+        display: flex;
+        gap: 30px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .card {
+        background: white;
+        color: #0047AB;
+        padding: 30px;
+        width: 220px;
+        border-radius: 15px;
+        text-decoration: none;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        transition: all 0.3s ease;
+    }
+
+    .card:hover {
+        transform: translateY(-8px) scale(1.03);
+        box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+    }
+
+    .card h2 {
+        margin: 0 0 10px 0;
+        font-size: 20px;
+    }
+
+    .card p {
+        font-size: 14px;
+        opacity: 0.8;
+    }
+
+    .icon {
+        font-size: 40px;
+        margin-bottom: 15px;
+    }
+
+    footer {
+        margin-top: 40px;
+        font-size: 12px;
+        opacity: 0.7;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Panel do Xuíz de Debate</h1>
+
+    <div class="buttons">
+        
+        <a href="https://avaliacion.vercel.app" class="card">
+            <div class="icon">📝</div>
+            <h2>Avaliación</h2>
+            <p>Accede á folla de avaliación do debate</p>
+        </a>
+
+        <a href="https://cronometro-saul-8nu6.vercel.app/" class="card">
+            <div class="icon">⏱️</div>
+            <h2>Cronómetro</h2>
+            <p>Controla os tempos das intervencións</p>
+        </a>
+
+    </div>
+
+    <footer>
+        Ferramentas para xuíces de debate
+    </footer>
+</div>
+
+</body>
+</html>
